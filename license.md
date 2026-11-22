@@ -194,6 +194,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Schedule I · Updated 2026-11-21 · Shared under the MIT License*
+*Schedule I · Updated 2026-11-22 · Shared under the MIT License*
 
-<!-- rev 2026-11-21 -->
+<!-- rev 2026-11-22 -->
